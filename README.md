@@ -5,6 +5,8 @@ Sintetizzatore/editor polifonico a **3 voci** per Commodore 64 con tastiera
 (cc65) e assembly (ca65). Usa il **`.cfg` di default di cc65** (nessuna
 configurazione custom del linker) e una GUI interamente disegnata in codice.
 
+![Screenshot di h64poly](screenshoot.png)
+
 Il motore sonoro implementa le **routine di Rob Hubbard** (vibrato con
 differenza nota+1 e oscillatore `01233210`, pulsework con rimbalzo
 `$08xx/$0Exx`, portamento up/down, drums con noise d’attacco, skydive,
